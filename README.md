@@ -617,6 +617,20 @@ The API test suite successfully passed all five tests during development.
 - Implement scheduled ETL execution.
 - Deploy the application to a cloud platform.
 - Add real-time monitoring and alerting capabilities.
+## Power BI Dashboard
+
+The project includes a three-page Power BI report covering electricity demand trends, model performance, cross-region evaluation, and data quality.
+
+### 1. Energy Demand Overview
+![Energy Demand Overview](screenshots/powerbi_overview.png)
+
+### 2. Model Performance
+![Model Performance](screenshots/powerbi_model_performance.png)
+
+### 3. Cross-Region & Data Quality
+![Cross-Region and Data Quality](screenshots/powerbi_cross_region.png)
+
+Power BI report: `powerbi/Smart_Energy_Prediction_System.pbix`
 
 ## Author
 
