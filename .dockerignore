@@ -1,0 +1,15 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.git/
+.vscode/
+.env
+.env.*
+!.env.example
+logs/
+notebooks/
+powerbi/
+docs/

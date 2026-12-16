@@ -1,0 +1,21 @@
+{
+    "project_name": "Smart Energy Prediction System",
+    "primary_country": "Germany",
+    "target_column": "DE_load_actual_entsoe_transparency",
+    "prediction_type": "Next-hour electricity demand",
+    "features": [
+        "hour",
+        "day_of_week",
+        "month",
+        "is_weekend",
+        "current_demand",
+        "lag_1",
+        "lag_24",
+        "lag_168"
+    ],
+    "best_model": "xgboost_model.pkl",
+    "calibration_model": "calibration_model.pkl",
+    "confidence_level": 0.9,
+    "interval_width_mw": 961.5984375000004,
+    "anomaly_threshold": 8
+}

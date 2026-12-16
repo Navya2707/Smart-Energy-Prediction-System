@@ -1,0 +1,3 @@
+Country,Evaluation,MAE_MW,RMSE_MW,R2_Score
+Germany,Original Test,527.73,709.54,0.9948
+France,Cross-Region Test,1584.497125462963,2255.2967353066447,0.962546276881309
